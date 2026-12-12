@@ -133,7 +133,6 @@ To test with a real camera or smartphone:
 .
 ├── runProject.m                          # Single main entry point for all modes
 ├── LICENSE                               # MIT License
-├── CONTRIBUTING.md                       # Contribution & dual-path guidelines
 ├── README.md                             # Project documentation
 ├── .github/
 │   ├── ISSUE_TEMPLATE/                   # Bug report & feature request templates
