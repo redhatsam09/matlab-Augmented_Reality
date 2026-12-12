@@ -1,0 +1,23 @@
+# MATLAB Drive session metadata
+.session/
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mat~
+*.fig~
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+
+# Compiled MEX and Simulink build artifacts
+*.mex*
+slprj/
+*.slxc
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db
