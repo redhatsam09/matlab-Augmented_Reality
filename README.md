@@ -134,10 +134,6 @@ To test with a real camera or smartphone:
 ├── runProject.m                          # Single main entry point for all modes
 ├── LICENSE                               # MIT License
 ├── README.md                             # Project documentation
-├── .github/
-│   ├── ISSUE_TEMPLATE/                   # Bug report & feature request templates
-│   ├── PULL_REQUEST_TEMPLATE.md          # PR checklist
-│   └── workflows/matlab_ci.yml           # GitHub Actions CI (test + demo)
 ├── assets/
 │   ├── floorplan_printable.png           # Printable A4 1:50 sheet + tag36h11 ID 0
 │   ├── floorplan_reference.mat           # Reference spec, RGB/gray sheet, tag grid
